@@ -1,0 +1,36 @@
+{
+  "node": {
+    "6078392e536a4847ed289007979981ce8ff53fb1a5": {
+      "workers": {
+        "app/chat/page": {
+          "moduleId": "[project]/my-firebase-app/my-react-app/.next-internal/server/app/chat/page/actions.js { ACTIONS_MODULE0 => \"[project]/my-firebase-app/my-react-app/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "continueConversation",
+          "filename": "my-firebase-app/my-react-app/src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/chat/page": "action-browser"
+      },
+      "filename": "my-firebase-app/my-react-app/src/app/actions.ts",
+      "exportedName": "continueConversation"
+    },
+    "60e604d7ebb2f94e7a7c95a5a03bd96ec85a21098d": {
+      "workers": {
+        "app/chat/page": {
+          "moduleId": "[project]/my-firebase-app/my-react-app/.next-internal/server/app/chat/page/actions.js { ACTIONS_MODULE0 => \"[project]/my-firebase-app/my-react-app/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "transcribeAudio",
+          "filename": "my-firebase-app/my-react-app/src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/chat/page": "action-browser"
+      },
+      "filename": "my-firebase-app/my-react-app/src/app/actions.ts",
+      "exportedName": "transcribeAudio"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "RsAcd0ELjJ1ynN2/7SW1iVo9whfXN9lm2bJJExFP4Jc="
+}

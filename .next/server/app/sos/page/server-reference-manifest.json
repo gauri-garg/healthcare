@@ -1,0 +1,20 @@
+{
+  "node": {
+    "605e7fcb39c2cca3314c24842474e915e494055fbd": {
+      "workers": {
+        "app/sos/page": {
+          "moduleId": "[project]/my-firebase-app/my-react-app/.next-internal/server/app/sos/page/actions.js { ACTIONS_MODULE0 => \"[project]/my-firebase-app/my-react-app/src/app/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getCalmingResponse",
+          "filename": "my-firebase-app/my-react-app/src/app/actions.ts"
+        }
+      },
+      "layer": {
+        "app/sos/page": "action-browser"
+      },
+      "exportedName": "getCalmingResponse",
+      "filename": "my-firebase-app/my-react-app/src/app/actions.ts"
+    }
+  },
+  "edge": {}
+}
